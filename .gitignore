@@ -42,6 +42,7 @@ next-env.d.ts
 
 # Firebase
 serviceAccountKey.json
+google-services.json
 
 # PWA
 public/sw.js
